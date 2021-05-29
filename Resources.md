@@ -10,7 +10,7 @@
 
 [The Pursuit Of The Hereafter](https://youtu.be/l-7ssGObOfk)
 
-[Life-Changing Motivation by Muhammad PBUH](https://youtu.be/P6dvxMny8Jg)
+[Life-Changing Motivation by Prophet Muhammad PBUH](https://youtu.be/P6dvxMny8Jg)
 
 
 
